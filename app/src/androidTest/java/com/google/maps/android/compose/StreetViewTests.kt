@@ -10,9 +10,11 @@ import com.google.maps.android.compose.streetview.StreetView
 import com.google.maps.android.compose.streetview.StreetViewCameraPositionState
 import com.google.maps.android.ktx.MapsExperimentalFeature
 import org.junit.Before
+import org.junit.Ignore
 import org.junit.Rule
 import org.junit.Test
 
+@Ignore("No map API key available")
 class StreetViewTests {
     @get:Rule
     val composeTestRule = createComposeRule()
